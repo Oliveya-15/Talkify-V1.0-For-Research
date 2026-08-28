@@ -1,0 +1,27 @@
+# --- Original Talkify chat mode ---
+streamlit
+python-dotenv
+PyPDF2
+langchain==0.3.25
+langchain-community==0.3.21
+langchain-groq==0.2.3
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.11
+faiss-cpu==1.13.2
+sentence-transformers==5.4.1
+huggingface_hub==1.14.0
+
+# --- New: research pipeline (boilerplate-cleaning study) ---
+pdfplumber==0.11.9
+scikit-learn>=1.3
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+
+# --- New: offline embedding backend used for the reproducible experiments
+#     (see src/embeddings/embed.py for why; not required for Chat mode,
+#     which still uses sentence-transformers/all-MiniLM-L6-v2 above) ---
+spacy>=3.7
+# after installing spacy, run:
+#   python -m spacy download en_core_web_md
+# (or install directly from the GitHub release wheel -- see README.md)

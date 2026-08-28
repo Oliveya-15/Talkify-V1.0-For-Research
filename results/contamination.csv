@@ -1,0 +1,15 @@
+document,num_pages,num_boilerplate_signatures,pct_chars_removed
+doc01_warn_report.pdf,16,0,0.0
+doc02_federal_register.pdf,15,5,5.35
+doc03_diesel_engine_rules.pdf,23,2,1.21
+doc04_layoutparser_paper.pdf,16,1,0.34
+doc05_dpr_paper.pdf,13,0,0.0
+doc07_cython_docs.pdf,11,0,0.0
+doc08_chelsea_transport_plan_fr.pdf,65,0,0.0
+doc09_reliance_annual_report.pdf,3,7,9.3
+doc10_creativity_ml_paper.pdf,8,0,0.0
+doc11_jal_traffic_report.pdf,5,0,0.0
+doc12_energy_tariff.pdf,2,3,2.68
+doc13_training_module.pdf,2,0,0.0
+doc14_demolition_committee_minutes_fr.pdf,2,0,0.0
+doc15_home_loan_rates.pdf,2,10,14.45

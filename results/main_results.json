@@ -1,0 +1,4780 @@
+{
+  "baseline_per_question": [
+    {
+      "id": "q001",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.12197895822013267,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "q002",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.07918781725888326,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q003",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0036441586280814577,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          16
+        ],
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q004",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q005",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          5
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ]
+      ]
+    },
+    {
+      "id": "q006",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 4,
+      "mean_contamination_ratio_top5": 0.47507946367447007,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          8
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          9
+        ],
+        [
+          "doc02_federal_register.pdf",
+          10
+        ],
+        [
+          "doc02_federal_register.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q007",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 4,
+      "mean_contamination_ratio_top5": 0.47507946367447007,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          8
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          9
+        ],
+        [
+          "doc02_federal_register.pdf",
+          10
+        ],
+        [
+          "doc02_federal_register.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q008",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.01595959595959596,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          14
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q009",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "q010",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q011",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0072737340179200635,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          21
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          10
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "q012",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.003490759753593429,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q013",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.003490759753593429,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q014",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          12
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "q015",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          17
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          22
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          23
+        ]
+      ]
+    },
+    {
+      "id": "q016",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          7
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q017",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q018",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q019",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0034297963558413717,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          11
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q020",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          5
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q021",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0035123966942148762,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          11
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          10
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q022",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          4
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          4
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          2
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "q023",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          6
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q024",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          7
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q025",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          3
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q026",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          8
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q027",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.003490759753593429,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          8
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q028",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q029",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.16666666666666666,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.23606285063571497,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc02_federal_register.pdf",
+          12
+        ],
+        [
+          "doc02_federal_register.pdf",
+          11
+        ],
+        [
+          "doc02_federal_register.pdf",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "q030",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.011152416356877323,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          9
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "q031",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q032",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          20
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          20
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          18
+        ]
+      ]
+    },
+    {
+      "id": "q033",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.25,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.04528301886792453,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          5
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          6
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          31
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q034",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.25,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.04528301886792453,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          5
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          6
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          31
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q035",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          25
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          5
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          25
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q036",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          27
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          30
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          28
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          29
+        ]
+      ]
+    },
+    {
+      "id": "q037",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0036519871106337276,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          26
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          14
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          24
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q038",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.09056603773584906,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          1
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q039",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.09056603773584906,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q040",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.07918781725888326,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          4
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q041",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.07918781725888326,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q042",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.09056603773584906,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q043",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "q044",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          12
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q045",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          3
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q046",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q047",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          5
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q048",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.25,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          1
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q049",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0035051546391752578,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          1
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          23
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "q050",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          16
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q051",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          16
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q052",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q053",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.1446531859317361,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q054",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.1446531859317361,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q055",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.18698377603594746,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q056",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.10196267898953397,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q057",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.07610209627647117,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q058",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0034297963558413717,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q059",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ]
+      ]
+    },
+    {
+      "id": "q060",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ]
+      ]
+    },
+    {
+      "id": "q061",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          2
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "q062",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.00379041248606466,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q063",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.003578947368421052,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          7
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          9
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q064",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q065",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.19769604255585566,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          12
+        ],
+        [
+          "doc02_federal_register.pdf",
+          11
+        ],
+        [
+          "doc14_demolition_committee_minutes_fr.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q066",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          6
+        ],
+        [
+          "doc01_warn_report.pdf",
+          8
+        ],
+        [
+          "doc01_warn_report.pdf",
+          11
+        ],
+        [
+          "doc01_warn_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q067",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.04269050694220213,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q068",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.16871787793945608,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q069",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.18698377603594746,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q070",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.16666666666666666,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.0850210970464135,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q071",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 1,
+      "mean_contamination_ratio_top5": 0.0850210970464135,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q072",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 2,
+      "mean_contamination_ratio_top5": 0.16871787793945608,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    }
+  ],
+  "cleaned_per_question": [
+    {
+      "id": "q001",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q002",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q003",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          16
+        ],
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q004",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q005",
+      "document": "doc01_warn_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc01_warn_report.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q006",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "q007",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q008",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          14
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q009",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "q010",
+      "document": "doc02_federal_register.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          15
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q011",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          21
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          10
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q012",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.25,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q013",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q014",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          12
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "q015",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          17
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          22
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          23
+        ]
+      ]
+    },
+    {
+      "id": "q016",
+      "document": "doc03_diesel_engine_rules.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc03_diesel_engine_rules.pdf",
+          7
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q017",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q018",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q019",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          11
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q020",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          13
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          5
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q021",
+      "document": "doc04_layoutparser_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          10
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          11
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q022",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          4
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          4
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          2
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "q023",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          6
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q024",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          7
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q025",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          3
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q026",
+      "document": "doc05_dpr_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          8
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          5
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q027",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          8
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q028",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q029",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.1111111111111111,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc02_federal_register.pdf",
+          11
+        ],
+        [
+          "doc02_federal_register.pdf",
+          12
+        ],
+        [
+          "doc02_federal_register.pdf",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "q030",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          9
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "q031",
+      "document": "doc07_cython_docs.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          1
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          8
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          13
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q032",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          20
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          20
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          18
+        ]
+      ]
+    },
+    {
+      "id": "q033",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.2,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          5
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          6
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          31
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q034",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.2,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc07_cython_docs.pdf",
+          5
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          6
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          31
+        ],
+        [
+          "doc07_cython_docs.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q035",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          25
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          5
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          25
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q036",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          27
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          30
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          28
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          29
+        ]
+      ]
+    },
+    {
+      "id": "q037",
+      "document": "doc08_chelsea_transport_plan_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc04_layoutparser_paper.pdf",
+          14
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          3
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          26
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          24
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "q038",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          1
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q039",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q040",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q041",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q042",
+      "document": "doc09_reliance_annual_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          3
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q043",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          14
+        ]
+      ]
+    },
+    {
+      "id": "q044",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          12
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q045",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          3
+        ],
+        [
+          "doc05_dpr_paper.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc02_federal_register.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q046",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q047",
+      "document": "doc10_creativity_ml_paper.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          5
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q048",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.25,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          1
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q049",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          1
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          23
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "q050",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc01_warn_report.pdf",
+          16
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q051",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc01_warn_report.pdf",
+          16
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q052",
+      "document": "doc11_jal_traffic_report.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc11_jal_traffic_report.pdf",
+          3
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          5
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          2
+        ],
+        [
+          "doc11_jal_traffic_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q053",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q054",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q055",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q056",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q057",
+      "document": "doc12_energy_tariff.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "q058",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q059",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ]
+      ]
+    },
+    {
+      "id": "q060",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          14
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc08_chelsea_transport_plan_fr.pdf",
+          57
+        ]
+      ]
+    },
+    {
+      "id": "q061",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          2
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc04_layoutparser_paper.pdf",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "q062",
+      "document": "doc13_training_module.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc13_training_module.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q063",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc05_dpr_paper.pdf",
+          7
+        ],
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "q064",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc10_creativity_ml_paper.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc02_federal_register.pdf",
+          14
+        ],
+        [
+          "doc03_diesel_engine_rules.pdf",
+          20
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "q065",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          11
+        ],
+        [
+          "doc02_federal_register.pdf",
+          12
+        ],
+        [
+          "doc14_demolition_committee_minutes_fr.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ],
+        [
+          "doc02_federal_register.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q066",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          1
+        ],
+        [
+          "doc01_warn_report.pdf",
+          6
+        ],
+        [
+          "doc01_warn_report.pdf",
+          8
+        ],
+        [
+          "doc01_warn_report.pdf",
+          11
+        ],
+        [
+          "doc01_warn_report.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "q067",
+      "document": "doc14_demolition_committee_minutes_fr.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc10_creativity_ml_paper.pdf",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "q068",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 0.5,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q069",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.1111111111111111,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc02_federal_register.pdf",
+          6
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          2
+        ],
+        [
+          "doc01_warn_report.pdf",
+          1
+        ],
+        [
+          "doc12_energy_tariff.pdf",
+          1
+        ],
+        [
+          "doc02_federal_register.pdf",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q070",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.16666666666666666,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q071",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q072",
+      "document": "doc15_home_loan_rates.pdf",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0,
+      "contaminated_in_top5": 0,
+      "mean_contamination_ratio_top5": 0.0,
+      "top5_sources": [
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          1
+        ],
+        [
+          "doc15_home_loan_rates.pdf",
+          2
+        ],
+        [
+          "doc09_reliance_annual_report.pdf",
+          1
+        ]
+      ]
+    }
+  ],
+  "baseline_summary": {
+    "recall@1": 0.5416666666666666,
+    "recall@3": 0.7222222222222222,
+    "recall@5": 0.7638888888888888,
+    "recall@10": 0.7916666666666666,
+    "mrr": 0.6400462962962963,
+    "mean_contaminated_chunks_in_top5": 0.3611111111111111,
+    "mean_contamination_ratio_top5": 0.0495921140670757,
+    "n_questions": 72
+  },
+  "cleaned_summary": {
+    "recall@1": 0.5555555555555556,
+    "recall@3": 0.6944444444444444,
+    "recall@5": 0.75,
+    "recall@10": 0.7916666666666666,
+    "mrr": 0.6382716049382716,
+    "mean_contaminated_chunks_in_top5": 0.0,
+    "mean_contamination_ratio_top5": 0.0,
+    "n_questions": 72
+  },
+  "num_chunks_baseline": 635,
+  "num_chunks_cleaned": 631
+}

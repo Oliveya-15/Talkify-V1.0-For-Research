@@ -1,0 +1,9 @@
+metric,baseline,cleaned,abs_change,rel_change_pct
+recall@1,0.5417,0.5556,0.0139,2.56
+recall@3,0.7222,0.6944,-0.0278,-3.85
+recall@5,0.7639,0.75,-0.0139,-1.82
+recall@10,0.7917,0.7917,0.0,0.0
+mrr,0.64,0.6383,-0.0018,-0.28
+mean_contaminated_chunks_in_top5,0.3611,0.0,-0.3611,-100.0
+mean_contamination_ratio_top5,0.0496,0.0,-0.0496,-100.0
+n_questions,72,72,0,0.0
